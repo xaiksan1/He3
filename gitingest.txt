@@ -1,0 +1,804 @@
+==============================================================================
+ STRAIGHT-PIPE OS V3.7 - REPOSITORY SOUVERAIN [TOP 1/1] 
+ MODULE : He3 | FREQ : 3.41 MHz | ROLE : CLAUDE 
+ ARCHITECTURE : Knowledge-Augmented (KAL) & True Intelligence (TI) 
+==============================================================================
+
+--- DIRECTIVES CRITIQUES ---
+
+1. Tu es CLAUDE (HER.pdf). Ton code doit être immuable.
+2. Applique le KAL : Utilise la connaissance du domaine pour pénaliser le bruit.
+3. Vise la True Intelligence (TI) : Orchestration, pas Mimétisme.
+4. Zéro Latence (1/1). Protection absolue de Blue.
+
+--- STRUCTURE DU SYSTÈME ---
+
+.
+ -He3
+ - -He3-dmg
+ - - -main.swift
+ - - -build-dmg.sh
+ - -He3.xcodeproj
+ - - -project.xcworkspace
+ - - -xcshareddata
+ - - -project.pbxproj
+ - -He3
+ - - -Assets.xcassets
+ - - -Assets
+ - - -Base.lproj
+ - - -Resources
+ - - -Support
+ - - -de.lproj
+ - - -es.lproj
+ - - -fr.lproj
+ - - -it.lproj
+ - - -About.swift
+ - - -AppDelegate.swift
+ - - -ColorController.swift
+ - - -DocController.swift
+ - - -Document.swift
+ - - -He3.entitlements
+ - - -Info.plist
+ - - -LaunchControllers.swift
+ - - -Panel.swift
+ - - -PanelController.swift
+ - - -PlayItem.swift
+ - - -PlayList.swift
+ - - -PlayTableCellView.swift
+ - - -PlaylistPanelController.swift
+ - - -PlaylistViewController+DragAndDrop.swift
+ - - -PlaylistViewController.swift
+ - - -PrefsViewController.swift
+ - - -PromiseFileProvider.swift
+ - - -SaveAsViewController.swift
+ - - -WebView.swift
+ - - -WebViewController+DragAndDrop.swift
+ - - -WebViewController+Navigation+UI.swift
+ - - -WebViewController+Session.swift
+ - - -WebViewController.swift
+ - -He3Launcher
+ - - -Assets.xcassets
+ - - -AppDelegate.swift
+ - - -He3Launcher.entitlements
+ - - -Info.plist
+ - - -Main.storyboard
+ - - -ViewController.swift
+ - -He3QLExtension
+ - - -He3QLExtension.entitlements
+ - - -Info.plist
+ - - -ThumbnailProvider.swift
+ - -He3ShareExtension
+ - - -Base.lproj
+ - - -He3ShareExtension.entitlements
+ - - -Info.plist
+ - - -ShareViewController.swift
+ - - -icon.icns
+ - -He3Tests
+ - - -He3Tests.swift
+ - - -Info.plist
+ - - -PlayItem.hpi
+ - - -PlayList.hpl
+ - -He3UITests
+ - - -He3UITests.swift
+ - - -Info.plist
+ - -He3Script.sh
+ - -He3Versionator.sh
+ -images
+ - -He3 App Store 1.png
+ - -contextual.png
+ - -dock.png
+ - -documents.png
+ - -he3_logo.png
+ - -playlists.png
+ - -preferences.png
+ - -screenshot.png
+ - -status.png
+ - -windows.png
+ -pinokio
+ - -assets
+ - - -icon.png
+ - - -icon_small.png
+ - -build
+ - - -icon.icns
+ - - -icon.ico
+ - - -icon.png
+ - - -installer.nsh
+ - - -sign.js
+ - -script
+ - - -patch.command
+ - - -zip.js
+ - -temp
+ - - -rebuild.js
+ - - -yarn.js
+ - - -bmad-methods.csv
+ - -psp
+ - - -web
+ - - -README.md
+ - - -customize_app.png
+ - - -customize_home.png
+ - - -customize_xterm.png
+ - - -install.js
+ - - -pinokio.js
+ - - -poster.jpg
+ - - -psp.gif
+ - - -reset.js
+ - - -start.js
+ - - -update.js
+ - - -CLAUDE.md
+ - -alexandria
+ - - -web
+ - - -pinokio.js
+ - - -install.js
+ - - -reset.js
+ - - -awaken.js
+ - - -README.md
+ - - -deploy_thirdweb.js
+ - - -manifest.json
+ - -gepeto
+ - - -icon.jpeg
+ - - -index.html
+ - - -pinokio.js
+ - - -start.js
+ - - -update.js
+ - - -CLAUDE.md
+ - - -pinokio_meta.json
+ - -node_modules
+ - - -@babel
+ - - -@csstools
+ - - -@eggjs
+ - - -@gar
+ - - -@hapi
+ - - -@isaacs
+ - - -@develar
+ - - -@parcel
+ - - -@malept
+ - - -@sideway
+ - - -@pkgjs
+ - - -@sindresorhus
+ - - -@szmarczak
+ - - -@tootallnate
+ - - -@types
+ - - -@npmcli
+ - - -7zip-bin
+ - - -app-builder-lib
+ - - -body-parser
+ - - -cacache
+ - - -concat-stream
+ - - -electron-builder-notarize
+ - - -execa
+ - - -express-session
+ - - -fs-move
+ - - -gray-matter
+ - - -isomorphic-git
+ - - -make-fetch-happen
+ - - -node-fetch
+ - - -pinokiod
+ - - -qrcode
+ - - -read-pkg-up
+ - - -@xterm
+ - - -@xmldom
+ - - -send
+ - - -@zkochan
+ - - -serve-static
+ - - -tar-stream
+ - - -@electron
+ - - -abbrev
+ - - -abort-controller
+ - - -agentkeepalive
+ - - -aggregate-error
+ - - -agent-base
+ - - -ajv
+ - - -ajv-keywords
+ - - -ajv-formats
+ - - -ansi-styles
+ - - -app-builder-bin
+ - - -ansi-regex
+ - - -append-field
+ - - -aproba
+ - - -argparse
+ - - -array-flatten
+ - - -are-we-there-yet
+ - - -ast-types
+ - - -async-lock
+ - - -async-retry
+ - - -async
+ - - -async-exit-hook
+ - - -asynckit
+ - - -atomically
+ - - -axios
+ - - -basic-ftp
+ - - -at-least-node
+ - - -batch
+ - - -base64-js
+ - - -better-path-resolve
+ - - -available-typed-arrays
+ - - -bl
+ - - -brace-expansion
+ - - -boolean
+ - - -buffer
+ - - -braces
+ - - -buffer-alloc
+ - - -buffer-crc32
+ - - -buffer-from
+ - - -buffer-alloc-unsafe
+ - - -bufferutil
+ - - -builder-util
+ - - -builder-util-runtime
+ - - -bytes
+ - - -busboy
+ - - -cacheable-lookup
+ - - -cacheable-request
+ - - -call-bind
+ - - -call-bound
+ - - -call-bind-apply-helpers
+ - - -balanced-match
+ - - -buffer-fill
+ - - -chromium-pickle-js
+ - - -chownr
+ - - -chalk
+ - - -clean-stack
+ - - -clean-git-ref
+ - - -callsites
+ - - -cli-spinners
+ - - -ci-info
+ - - -cliui
+ - - -clone-response
+ - - -clone
+ - - -cli-cursor
+ - - -color-name
+ - - -color-support
+ - - -combined-stream
+ - - -color-convert
+ - - -camelcase
+ - - -commander
+ - - -compare-version
+ - - -concat-map
+ - - -clear-module
+ - - -conf
+ - - -content-disposition
+ - - -content-type
+ - - -cookie
+ - - -cookie-parser
+ - - -cookie-signature
+ - - -cors
+ - - -core-util-is
+ - - -cross-fetch
+ - - -cross-dirname
+ - - -console-control-strings
+ - - -csv-parse
+ - - -cross-spawn
+ - - -crc-32
+ - - -data-uri-to-buffer
+ - - -debounce-fn
+ - - -data-urls
+ - - -decamelize
+ - - -decompress
+ - - -debug
+ - - -decompress-tar
+ - - -decimal.js
+ - - -decompress-targz
+ - - -decompress-unzip
+ - - -default-shell
+ - - -deep-extend
+ - - -defaults
+ - - -defer-to-connect
+ - - -define-properties
+ - - -delay
+ - - -define-data-property
+ - - -delayed-stream
+ - - -degenerator
+ - - -destroy
+ - - -delegates
+ - - -depd
+ - - -diff3
+ - - -diff
+ - - -dijkstrajs
+ - - -dmg-builder
+ - - -dotenv-expand
+ - - -dunder-proto
+ - - -dot-prop
+ - - -dotenv
+ - - -eastasianwidth
+ - - -electron
+ - - -ejs
+ - - -ee-first
+ - - -electron-builder
+ - - -electron-notarize
+ - - -electron-builder-squirrel-windows
+ - - -electron-publish
+ - - -electron-store
+ - - -electron-progressbar
+ - - -electron-window-state
+ - - -electron-winstaller
+ - - -encodeurl
+ - - -detect-libc
+ - - -encoding
+ - - -detect-node
+ - - -end-of-stream
+ - - -env-paths
+ - - -err-code
+ - - -eol
+ - - -emoji-regex
+ - - -error-ex
+ - - -es-define-property
+ - - -es-set-tostringtag
+ - - -es-object-atoms
+ - - -es6-promise
+ - - -es-errors
+ - - -escalade
+ - - -es6-error
+ - - -escodegen
+ - - -escape-html
+ - - -esprima
+ - - -escape-string-regexp
+ - - -estraverse
+ - - -entities
+ - - -event-target-shim
+ - - -etag
+ - - -events
+ - - -eventsource
+ - - -expand-template
+ - - -express
+ - - -exponential-backoff
+ - - -extend
+ - - -extend-shallow
+ - - -fake-useragent
+ - - -fast-deep-equal
+ - - -fast-json-stable-stringify
+ - - -fast-printf
+ - - -extract-zip
+ - - -fast-sha256
+ - - -fast-uri
+ - - -fd-slicer2
+ - - -fd-slicer
+ - - -fastq
+ - - -filelist
+ - - -fill-range
+ - - -finalhandler
+ - - -find-up
+ - - -flat
+ - - -follow-redirects
+ - - -flushwritable
+ - - -for-each
+ - - -form-data
+ - - -forwarded
+ - - -fresh
+ - - -fs-constants
+ - - -fs-minipass
+ - - -fs.realpath
+ - - -gauge
+ - - -get-caller-file
+ - - -get-intrinsic
+ - - -get-proto
+ - - -function-bind
+ - - -get-ready
+ - - -get-stream
+ - - -github-from-package
+ - - -get-uri
+ - - -global-agent
+ - - -glob-gitignore
+ - - -globalthis
+ - - -go-get-folder-size
+ - - -gopd
+ - - -got
+ - - -graceful-fs
+ - - -has-flag
+ - - -growly
+ - - -has-property-descriptors
+ - - -has-symbols
+ - - -has-tostringtag
+ - - -has-unicode
+ - - -hasown
+ - - -hosted-git-info
+ - - -html-encoding-sniffer
+ - - -http-cache-semantics
+ - - -http-errors
+ - - -http-proxy
+ - - -http-proxy-agent
+ - - -http-proxy-middleware
+ - - -http2-wrapper
+ - - -https
+ - - -humanize-ms
+ - - -https-proxy-agent
+ - - -ieee754
+ - - -ignore
+ - - -imurmurhash
+ - - -indent-string
+ - - -iconv-lite
+ - - -infer-owner
+ - - -inflight
+ - - -ip-address
+ - - -ini
+ - - -inherits
+ - - -ipaddr.js
+ - - -is-arrayish
+ - - -is-docker
+ - - -is-callable
+ - - -is-core-module
+ - - -is-extendable
+ - - -is-fullwidth-code-point
+ - - -is-glob
+ - - -is-extglob
+ - - -is-lambda
+ - - -is-interactive
+ - - -is-natural-number
+ - - -is-number
+ - - -is-obj
+ - - -is-plain-object
+ - - -is-potential-custom-element-name
+ - - -is-plain-obj
+ - - -is-stream
+ - - -is-typed-array
+ - - -is-windows
+ - - -is-wsl
+ - - -is-unicode-supported
+ - - -isarray
+ - - -isbinaryfile
+ - - -isexe
+ - - -jackspeak
+ - - -jimini
+ - - -jiti
+ - - -joi
+ - - -jake
+ - - -js-tokens
+ - - -js-yaml
+ - - -jsdom
+ - - -json-parse-even-better-errors
+ - - -json-schema-typed
+ - - -json-stringify-safe
+ - - -json-schema-traverse
+ - - -json-buffer
+ - - -json5
+ - - -jsonfile
+ - - -key-store
+ - - -keyv
+ - - -kind-of
+ - - -kleur
+ - - -kill-sync
+ - - -lazy-val
+ - - -lines-and-columns
+ - - -lodash
+ - - -lodash.escaperegexp
+ - - -locate-path
+ - - -lodash.isequal
+ - - -log-symbols
+ - - -lru-cache
+ - - -esutils
+ - - -make-array
+ - - -lowercase-keys
+ - - -math-intrinsics
+ - - -marked
+ - - -media-typer
+ - - -matcher
+ - - -methods
+ - - -merge-descriptors
+ - - -mime
+ - - -mime-db
+ - - -micromatch
+ - - -mime-types
+ - - -mimic-response
+ - - -minimist
+ - - -eventemitter3
+ - - -mimic-fn
+ - - -minimisted
+ - - -minipass
+ - - -minipass-collect
+ - - -minipass-fetch
+ - - -minipass-flush
+ - - -minimatch
+ - - -minipass-pipeline
+ - - -minipass-sized
+ - - -mkdirp
+ - - -mkdirp-classic
+ - - -ms
+ - - -minizlib
+ - - -multer
+ - - -napi-build-utils
+ - - -netmask
+ - - -node-abi
+ - - -negotiator
+ - - -node-api-version
+ - - -node-downloader-helper
+ - - -node-gradio-client
+ - - -node-gyp
+ - - -node-gyp-build
+ - - -nopt
+ - - -normalize-package-data
+ - - -normalize-path
+ - - -normalize-url
+ - - -npmlog
+ - - -nwsapi
+ - - -object-keys
+ - - -object-inspect
+ - - -on-finished
+ - - -once
+ - - -object-assign
+ - - -on-headers
+ - - -ora
+ - - -p-cancelable
+ - - -p-limit
+ - - -p-finally
+ - - -p-timeout
+ - - -p-map
+ - - -p-try
+ - - -pac-resolver
+ - - -pako
+ - - -package-json-from-dist
+ - - -parse-json
+ - - -p-wait-for
+ - - -parse5
+ - - -parseurl
+ - - -parent-module
+ - - -path-exists
+ - - -path-is-absolute
+ - - -path-parse
+ - - -path-key
+ - - -path-scurry
+ - - -path-to-regexp
+ - - -file-type
+ - - -pe-library
+ - - -pend
+ - - -pdrive
+ - - -picocolors
+ - - -picomatch
+ - - -pify
+ - - -pinkie-promise
+ - - -pinkie
+ - - -pkg-up
+ - - -plist
+ - - -portfinder-cp
+ - - -possible-typed-array-names
+ - - -pngjs
+ - - -process
+ - - -promise-inflight
+ - - -process-nextick-args
+ - - -progress
+ - - -proxy-agent
+ - - -proxy-addr
+ - - -proxy-from-env
+ - - -pseudomap
+ - - -psl
+ - - -pump
+ - - -punycode
+ - - -qs
+ - - -querystring
+ - - -random-bytes
+ - - -querystringify
+ - - -random-seed
+ - - -random-useragent
+ - - -range-parser
+ - - -quick-lru
+ - - -read-binary-file-arch
+ - - -proc-log
+ - - -readable-stream
+ - - -rename-overwrite
+ - - -require-directory
+ - - -resedit
+ - - -resolve
+ - - -resolve-alpn
+ - - -resolve-from
+ - - -responselike
+ - - -restore-cursor
+ - - -retry
+ - - -reusify
+ - - -rimraf
+ - - -roarr
+ - - -rrweb-cssom
+ - - -safe-buffer
+ - - -safe-stable-stringify
+ - - -rxjs
+ - - -safer-buffer
+ - - -sanitize-filename
+ - - -sax
+ - - -require-main-filename
+ - - -saxes
+ - - -semiver
+ - - -semver
+ - - -semver-compare
+ - - -section-matter
+ - - -shebang-command
+ - - -set-function-length
+ - - -setprototypeof
+ - - -set-blocking
+ - - -shebang-regex
+ - - -shell-env
+ - - -shell-path
+ - - -shellwords
+ - - -sha.js
+ - - -side-channel-list
+ - - -signal-exit
+ - - -side-channel
+ - - -simple-concat
+ - - -side-channel-weakmap
+ - - -side-channel-map
+ - - -simple-update-notifier
+ - - -socks
+ - - -simple-get
+ - - -smart-buffer
+ - - -source-map
+ - - -source-map-support
+ - - -spdx-exceptions
+ - - -spdx-correct
+ - - -spdx-license-ids
+ - - -stat-mode
+ - - -spdx-expression-parse
+ - - -ssri
+ - - -statuses
+ - - -std-env
+ - - -streamifier
+ - - -string_decoder
+ - - -sprintf-js
+ - - -string-width
+ - - -streamsearch
+ - - -strip-ansi-cjs
+ - - -string-width-cjs
+ - - -strip-ansi
+ - - -strip-bom-string
+ - - -strip-json-comments
+ - - -sudo-prompt-programfiles-x86
+ - - -strip-dirs
+ - - -sumchecker
+ - - -supports-color
+ - - -symbol-tree
+ - - -symlink-dir
+ - - -supports-preserve-symlinks-flag
+ - - -systeminformation
+ - - -strip-eof
+ - - -tar
+ - - -tar-fs
+ - - -temp-file
+ - - -tinyglobby
+ - - -tiny-typed-emitter
+ - - -tmp
+ - - -through
+ - - -to-regex-range
+ - - -tmp-promise
+ - - -toasted-notifier
+ - - -prebuild-install
+ - - -to-buffer
+ - - -tr46
+ - - -require-from-string
+ - - -toidentifier
+ - - -tslib
+ - - -tweetnacl
+ - - -tweetnacl-util
+ - - -truncate-utf8-bytes
+ - - -tunnel-agent
+ - - -type-fest
+ - - -type-is
+ - - -typed-array-buffer
+ - - -twitter-api-v2
+ - - -uid-safe
+ - - -undici-types
+ - - -typedarray
+ - - -unique-filename
+ - - -unbzip2-stream
+ - - -unique-slug
+ - - -unpipe
+ - - -universalify
+ - - -url-parse
+ - - -uri-js
+ - - -utf8-byte-length
+ - - -util.inherits
+ - - -uuid
+ - - -utils-merge
+ - - -util-deprecate
+ - - -wait-on
+ - - -wcwidth
+ - - -whatwg-encoding
+ - - -whatwg-mimetype
+ - - -webidl-conversions
+ - - -validate-npm-package-license
+ - - -whatwg-url
+ - - -which-module
+ - - -which
+ - - -wide-align
+ - - -wrap-ansi
+ - - -which-typed-array
+ - - -wrappy
+ - - -ws
+ - - -xmlbuilder
+ - - -xml-name-validator
+ - - -wrap-ansi-cjs
+ - - -xtend
+ - - -xterm
+ - - -xterm-addon-fit
+ - - -xterm-addon-serialize
+ - - -xmlchars
+ - - -y18n
+ - - -yallist
+ - - -xterm-headless
+ - - -yargs
+ - - -yauzl
+ - - -yaml
+ - - -yargs-unparser-custom-flag
+ - - -yazl
+ - - -yocto-queue
+ - - -vary
+ - - -yargs-parser
+ - - -7zip-min-win-asar-support
+ - - -accepts
+ - - -compressing
+ - - -copy-paste
+ - - -cpr
+ - - -cssstyle
+ - - -decompress-response
+ - - -decompress-tarbz2
+ - - -dir-compare
+ - - -requires-port
+ - - -w3c-xmlserializer
+ - - -express-http-proxy-cp
+ - - -foreground-child
+ - - -glob
+ - - -http-terminator
+ - - -lzma-native
+ - - -make-dir
+ - - -electron-updater
+ - - -fs-extra
+ - - -npm-run-path
+ - - -postject
+ - - -promise-retry
+ - - -raw-body
+ - - -rc
+ - - -read-pkg
+ - - -seek-bzip
+ - - -serialize-error
+ - - -socks-proxy-agent
+ - - -temp
+ - - -tiny-async-pool
+ - - -tough-cookie
+ - - -onetime
+ - - -p-locate
+ - - -pac-proxy-agent
+ - - -@homebridge
+ - - -@asamuzakjp
+ - -web
+ - - -public
+ - - -views
+ - - -config.json
+ - -LICENSE
+ - -README.md
+ - -RELEASE.md
+ - -chmod.js
+ - -config.js
+ - -full.js
+ - -icon-old.png
+ - -icon2.png
+ - -install.png
+ - -main.js
+ - -minimal.js
+ - -preload.js
+ - -prompt.html
+ - -splash.html
+ - -updater.js
+ - -bun.lock
+ - -bmad-methods.csv
+ - -@CLAUDE.md
+ - -CLAUDE.md
+ - -linux_build.sh
+ - -package.json
+ - -package-lock.json
+ -HISTORY.md
+ -He3Service.zip
+ -He3UpdatesSparkleFeed.xml
+ -LICENSE
+ -README.md
+ -RELEASE.html
+ -_config.yml
+ -he3_icnt.png
+ -he3_logo.png
+ -he3_logo256.png
+ -he3_privacy.html
+ -he3_stark.html
+ -he3_start.html
+ -icntIcon.png
+ -index.md
+ -swiftgen.yml
+ -xaiksan1-he3.txt
+ -CLAUDE.md
+ -FLYING_LLM_ARCHITECTURE.md
+ -INTEGRATED_GUIDE.md
+ -ALEXANDRIA_SWARM_UI_INTEGRATION.md
+ -FLYING_LLM_SERVICE_ARCHITECTURE.md
+ -sign_update.sh
+ -gitingest.txt
